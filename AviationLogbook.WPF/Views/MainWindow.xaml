@@ -1,0 +1,184 @@
+<Window x:Class="AviationLogbook.WPF.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:sys="clr-namespace:System;assembly=mscorlib"
+        xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+        xmlns:viewModels="clr-namespace:AviationLogbook.WPF.ViewModels"
+        xmlns:views="clr-namespace:AviationLogbook.WPF.Views"
+        Title="{Binding Title}" Height="800" Width="1200"
+        Background="{DynamicResource MaterialDesignPaper}"
+        TextElement.Foreground="{DynamicResource MaterialDesignBody}"
+        TextElement.FontWeight="Regular"
+        TextElement.FontSize="13"
+        TextOptions.TextFormattingMode="Ideal"
+        TextOptions.TextRenderingMode="Auto">
+
+    <Window.Resources>
+        <DataTemplate DataType="{x:Type viewModels:DashboardViewModel}">
+            <views:DashboardView />
+        </DataTemplate>
+        <DataTemplate DataType="{x:Type viewModels:FlightListViewModel}">
+            <views:FlightListView />
+        </DataTemplate>
+        <DataTemplate DataType="{x:Type viewModels:FlightEditViewModel}">
+            <views:FlightEditView />
+        </DataTemplate>
+        <DataTemplate DataType="{x:Type viewModels:AircraftListViewModel}">
+            <views:AircraftListView />
+        </DataTemplate>
+        <DataTemplate DataType="{x:Type viewModels:PilotListViewModel}">
+            <views:PilotListView />
+        </DataTemplate>
+        <DataTemplate DataType="{x:Type viewModels:ReportsViewModel}">
+            <views:ReportsView />
+        </DataTemplate>
+    </Window.Resources>
+
+    <materialDesign:DialogHost Identifier="RootDialog">
+        <DockPanel>
+            <!-- Menu Bar -->
+            <Menu DockPanel.Dock="Top" Background="{DynamicResource MaterialDesignPaper}">
+                <MenuItem Header="_File">
+                    <MenuItem Header="_New Flight" Command="{Binding NewFlightCommand}">
+                        <MenuItem.Icon>
+                            <materialDesign:PackIcon Kind="Plus" />
+                        </MenuItem.Icon>
+                    </MenuItem>
+                    <Separator />
+                    <MenuItem Header="_Exit" Command="{Binding ExitCommand}">
+                        <MenuItem.Icon>
+                            <materialDesign:PackIcon Kind="ExitToApp" />
+                        </MenuItem.Icon>
+                    </MenuItem>
+                </MenuItem>
+                <MenuItem Header="_Flights">
+                    <MenuItem Header="_All Flights" Command="{Binding ShowFlightsCommand}">
+                        <MenuItem.Icon>
+                            <materialDesign:PackIcon Kind="Airplane" />
+                        </MenuItem.Icon>
+                    </MenuItem>
+                    <MenuItem Header="_New Flight" Command="{Binding NewFlightCommand}">
+                        <MenuItem.Icon>
+                            <materialDesign:PackIcon Kind="Plus" />
+                        </MenuItem.Icon>
+                    </MenuItem>
+                </MenuItem>
+                <MenuItem Header="_Aircraft">
+                    <MenuItem Header="_Manage Aircraft" Command="{Binding ShowAircraftCommand}">
+                        <MenuItem.Icon>
+                            <materialDesign:PackIcon Kind="AirplaneTakeoff" />
+                        </MenuItem.Icon>
+                    </MenuItem>
+                </MenuItem>
+                <MenuItem Header="_Pilots">
+                    <MenuItem Header="_Manage Pilots" Command="{Binding ShowPilotsCommand}">
+                        <MenuItem.Icon>
+                            <materialDesign:PackIcon Kind="Account" />
+                        </MenuItem.Icon>
+                    </MenuItem>
+                </MenuItem>
+                <MenuItem Header="_Reports">
+                    <MenuItem Header="_View Reports" Command="{Binding ShowReportsCommand}">
+                        <MenuItem.Icon>
+                            <materialDesign:PackIcon Kind="ChartLine" />
+                        </MenuItem.Icon>
+                    </MenuItem>
+                </MenuItem>
+            </Menu>
+
+            <!-- Navigation Sidebar -->
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="250" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+                <!-- Left Navigation Panel -->
+                <Border Grid.Column="0" Background="{DynamicResource MaterialDesignDarkBackground}" 
+                        BorderBrush="{DynamicResource MaterialDesignDivider}" BorderThickness="0,0,1,0">
+                    <ScrollViewer VerticalScrollBarVisibility="Auto">
+                        <StackPanel Margin="0,20,0,20">
+                            <Button Style="{StaticResource MaterialDesignFlatButton}" 
+                                    Command="{Binding ShowDashboardCommand}" 
+                                    HorizontalAlignment="Stretch" HorizontalContentAlignment="Left"
+                                    Margin="10,5" Padding="15,10" Foreground="White">
+                                <StackPanel Orientation="Horizontal">
+                                    <materialDesign:PackIcon Kind="ViewDashboard" Margin="0,0,10,0" />
+                                    <TextBlock Text="Dashboard" />
+                                </StackPanel>
+                            </Button>
+
+                            <Button Style="{StaticResource MaterialDesignFlatButton}" 
+                                    Command="{Binding ShowFlightsCommand}" 
+                                    HorizontalAlignment="Stretch" HorizontalContentAlignment="Left"
+                                    Margin="10,5" Padding="15,10" Foreground="White">
+                                <StackPanel Orientation="Horizontal">
+                                    <materialDesign:PackIcon Kind="Airplane" Margin="0,0,10,0" />
+                                    <TextBlock Text="Flights" />
+                                </StackPanel>
+                            </Button>
+
+                            <Button Style="{StaticResource MaterialDesignFlatButton}" 
+                                    Command="{Binding ShowAircraftCommand}" 
+                                    HorizontalAlignment="Stretch" HorizontalContentAlignment="Left"
+                                    Margin="10,5" Padding="15,10" Foreground="White">
+                                <StackPanel Orientation="Horizontal">
+                                    <materialDesign:PackIcon Kind="AirplaneTakeoff" Margin="0,0,10,0" />
+                                    <TextBlock Text="Aircraft" />
+                                </StackPanel>
+                            </Button>
+
+                            <Button Style="{StaticResource MaterialDesignFlatButton}" 
+                                    Command="{Binding ShowPilotsCommand}" 
+                                    HorizontalAlignment="Stretch" HorizontalContentAlignment="Left"
+                                    Margin="10,5" Padding="15,10" Foreground="White">
+                                <StackPanel Orientation="Horizontal">
+                                    <materialDesign:PackIcon Kind="Account" Margin="0,0,10,0" />
+                                    <TextBlock Text="Pilots" />
+                                </StackPanel>
+                            </Button>
+
+                            <Button Style="{StaticResource MaterialDesignFlatButton}" 
+                                    Command="{Binding ShowReportsCommand}" 
+                                    HorizontalAlignment="Stretch" HorizontalContentAlignment="Left"
+                                    Margin="10,5" Padding="15,10" Foreground="White">
+                                <StackPanel Orientation="Horizontal">
+                                    <materialDesign:PackIcon Kind="ChartLine" Margin="0,0,10,0" />
+                                    <TextBlock Text="Reports" />
+                                </StackPanel>
+                            </Button>
+
+                            <Separator Margin="10" Background="{DynamicResource MaterialDesignDivider}" />
+
+                            <Button Style="{StaticResource MaterialDesignRaisedAccentButton}" 
+                                    Command="{Binding NewFlightCommand}" 
+                                    HorizontalAlignment="Stretch"
+                                    Margin="10,5" Padding="15,10">
+                                <StackPanel Orientation="Horizontal">
+                                    <materialDesign:PackIcon Kind="Plus" Margin="0,0,10,0" />
+                                    <TextBlock Text="New Flight" />
+                                </StackPanel>
+                            </Button>
+                        </StackPanel>
+                    </ScrollViewer>
+                </Border>
+
+                <!-- Main Content Area -->
+                <Border Grid.Column="1" Background="{DynamicResource MaterialDesignBackground}">
+                    <ContentControl Content="{Binding CurrentViewModel}" />
+                </Border>
+            </Grid>
+
+            <!-- Status Bar -->
+            <StatusBar DockPanel.Dock="Bottom" Background="{DynamicResource MaterialDesignPaper}">
+                <StatusBarItem>
+                    <TextBlock Text="Ready" />
+                </StatusBarItem>
+                <Separator />
+                <StatusBarItem HorizontalAlignment="Right">
+                    <TextBlock Text="{Binding Source={x:Static sys:DateTime.Now}, StringFormat='yyyy-MM-dd HH:mm'}" />
+                </StatusBarItem>
+            </StatusBar>
+        </DockPanel>
+    </materialDesign:DialogHost>
+</Window>

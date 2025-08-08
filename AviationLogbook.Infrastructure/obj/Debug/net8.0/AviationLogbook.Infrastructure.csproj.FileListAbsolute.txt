@@ -1,0 +1,17 @@
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Infrastructure/bin/Debug/net8.0/AviationLogbook.Infrastructure.deps.json
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Infrastructure/bin/Debug/net8.0/AviationLogbook.Infrastructure.runtimeconfig.json
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Infrastructure/bin/Debug/net8.0/AviationLogbook.Infrastructure.dll
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Infrastructure/bin/Debug/net8.0/AviationLogbook.Infrastructure.pdb
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Infrastructure/bin/Debug/net8.0/AviationLogbook.Domain.dll
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Infrastructure/bin/Debug/net8.0/AviationLogbook.Domain.pdb
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Infrastructure/obj/Debug/net8.0/AviationLogbook.Infrastructure.csproj.AssemblyReference.cache
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Infrastructure/obj/Debug/net8.0/AviationLogbook.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Infrastructure/obj/Debug/net8.0/AviationLogbook.Infrastructure.AssemblyInfoInputs.cache
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Infrastructure/obj/Debug/net8.0/AviationLogbook.Infrastructure.AssemblyInfo.cs
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Infrastructure/obj/Debug/net8.0/AviationLogbook.Infrastructure.csproj.CoreCompileInputs.cache
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Infrastructure/obj/Debug/net8.0/Aviation.A4F2AFC1.Up2Date
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Infrastructure/obj/Debug/net8.0/AviationLogbook.Infrastructure.dll
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Infrastructure/obj/Debug/net8.0/refint/AviationLogbook.Infrastructure.dll
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Infrastructure/obj/Debug/net8.0/AviationLogbook.Infrastructure.pdb
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Infrastructure/obj/Debug/net8.0/AviationLogbook.Infrastructure.genruntimeconfig.cache
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Infrastructure/obj/Debug/net8.0/ref/AviationLogbook.Infrastructure.dll

@@ -1,0 +1,11 @@
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Domain/bin/Debug/net8.0/AviationLogbook.Domain.deps.json
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Domain/bin/Debug/net8.0/AviationLogbook.Domain.dll
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Domain/bin/Debug/net8.0/AviationLogbook.Domain.pdb
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Domain/obj/Debug/net8.0/AviationLogbook.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Domain/obj/Debug/net8.0/AviationLogbook.Domain.AssemblyInfoInputs.cache
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Domain/obj/Debug/net8.0/AviationLogbook.Domain.AssemblyInfo.cs
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Domain/obj/Debug/net8.0/AviationLogbook.Domain.csproj.CoreCompileInputs.cache
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Domain/obj/Debug/net8.0/AviationLogbook.Domain.dll
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Domain/obj/Debug/net8.0/refint/AviationLogbook.Domain.dll
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Domain/obj/Debug/net8.0/AviationLogbook.Domain.pdb
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Domain/obj/Debug/net8.0/ref/AviationLogbook.Domain.dll

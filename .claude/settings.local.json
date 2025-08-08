@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet new:*)",
+      "Bash(wget:*)",
+      "Bash(sudo dpkg:*)",
+      "Bash(rm:*)",
+      "Bash(export PATH=\"$PATH:$HOME/.dotnet\")",
+      "Bash(dotnet --version)",
+      "Bash(dotnet workload install:*)",
+      "Bash(dotnet sln add:*)",
+      "Bash(dotnet build)"
+    ],
+    "deny": []
+  }
+}

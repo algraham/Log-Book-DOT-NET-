@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AviationLogbook.Domain", "AviationLogbook.Domain\AviationLogbook.Domain.csproj", "{F8087F3A-64BD-4E4F-8AB2-C142E083176C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AviationLogbook.Application", "AviationLogbook.Application\AviationLogbook.Application.csproj", "{6CD71398-7E50-41EA-8440-04C679CC875E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AviationLogbook.Infrastructure", "AviationLogbook.Infrastructure\AviationLogbook.Infrastructure.csproj", "{873FDE9D-5331-4123-BB55-A410FB4984A0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AviationLogbook.Tests", "AviationLogbook.Tests\AviationLogbook.Tests.csproj", "{FCC96F1B-BAE6-4B28-8F9C-57E5FF342674}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AviationLogbook.WPF", "AviationLogbook.WPF\AviationLogbook.WPF.csproj", "{73A86D05-75E8-490C-93DA-8426A02BB011}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F8087F3A-64BD-4E4F-8AB2-C142E083176C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F8087F3A-64BD-4E4F-8AB2-C142E083176C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F8087F3A-64BD-4E4F-8AB2-C142E083176C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F8087F3A-64BD-4E4F-8AB2-C142E083176C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6CD71398-7E50-41EA-8440-04C679CC875E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6CD71398-7E50-41EA-8440-04C679CC875E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6CD71398-7E50-41EA-8440-04C679CC875E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6CD71398-7E50-41EA-8440-04C679CC875E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{873FDE9D-5331-4123-BB55-A410FB4984A0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{873FDE9D-5331-4123-BB55-A410FB4984A0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{873FDE9D-5331-4123-BB55-A410FB4984A0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{873FDE9D-5331-4123-BB55-A410FB4984A0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FCC96F1B-BAE6-4B28-8F9C-57E5FF342674}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FCC96F1B-BAE6-4B28-8F9C-57E5FF342674}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FCC96F1B-BAE6-4B28-8F9C-57E5FF342674}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FCC96F1B-BAE6-4B28-8F9C-57E5FF342674}.Release|Any CPU.Build.0 = Release|Any CPU
+		{73A86D05-75E8-490C-93DA-8426A02BB011}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{73A86D05-75E8-490C-93DA-8426A02BB011}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{73A86D05-75E8-490C-93DA-8426A02BB011}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{73A86D05-75E8-490C-93DA-8426A02BB011}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

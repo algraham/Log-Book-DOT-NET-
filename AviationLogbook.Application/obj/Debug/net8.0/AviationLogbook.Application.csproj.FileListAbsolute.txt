@@ -1,0 +1,15 @@
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Application/obj/Debug/net8.0/AviationLogbook.Application.csproj.AssemblyReference.cache
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Application/obj/Debug/net8.0/AviationLogbook.Application.GeneratedMSBuildEditorConfig.editorconfig
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Application/obj/Debug/net8.0/AviationLogbook.Application.AssemblyInfoInputs.cache
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Application/obj/Debug/net8.0/AviationLogbook.Application.AssemblyInfo.cs
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Application/obj/Debug/net8.0/AviationLogbook.Application.csproj.CoreCompileInputs.cache
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Application/bin/Debug/net8.0/AviationLogbook.Application.deps.json
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Application/bin/Debug/net8.0/AviationLogbook.Application.dll
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Application/bin/Debug/net8.0/AviationLogbook.Application.pdb
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Application/bin/Debug/net8.0/AviationLogbook.Domain.dll
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Application/bin/Debug/net8.0/AviationLogbook.Domain.pdb
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Application/obj/Debug/net8.0/Aviation.DC30D787.Up2Date
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Application/obj/Debug/net8.0/AviationLogbook.Application.dll
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Application/obj/Debug/net8.0/refint/AviationLogbook.Application.dll
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Application/obj/Debug/net8.0/AviationLogbook.Application.pdb
+/mnt/c/Users/allan/OneDrive/Coding/Log-Book-DOT-NET-/AviationLogbook.Application/obj/Debug/net8.0/ref/AviationLogbook.Application.dll
